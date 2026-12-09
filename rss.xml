@@ -15,7 +15,7 @@
 
 <item>
 	<title>Kleiner Kalender, große Übersicht</title>
-	<description>&lt;p&gt;Zwar veröffentliche ich ihn nicht jedes Jahr, aber noch immer gestalte ich mir zum Jahresende einen Halbmonatskalender. In der Größe DIN A5 ist er kompakt und handlich, dank großer Zahlen lässt er sich trotzdem aus der Entfernung lesen und die Tageskästchen sind mit rund 8 cm² groß genug für Notizen und Termine.&lt;/p&gt;
+	<description>&lt;p&gt;Zwar veröffentliche ich ihn nicht jedes Jahr, aber noch immer gestalte ich mir zum Jahresende einen Halbmonatskalender. In der Größe &lt;abbr&gt;DIN&lt;/abbr&gt; A5 ist er kompakt und handlich, dank großer Zahlen lässt er sich trotzdem aus der Entfernung lesen und die Tageskästchen sind mit rund 8 cm² groß genug für Notizen und Termine.&lt;/p&gt;
 
 &lt;p&gt;&lt;img src=&quot;material/hmk2027.jpg&quot; alt=&quot;Details meines Halbmonatskalenders 2027&quot; /&gt;&lt;/p&gt;
 
@@ -25,7 +25,9 @@
 
 &lt;p&gt;Achtung beim Ausdrucken: Einige Drucker verkleinern die Seiten, unbedingt „Originalgröße“ oder „Skalierung 100%“ oder ähnliches einstellen. Ich empfehle, die gedruckten Seiten dann zu halbieren, zu sortieren und schließlich die 24 Einzelblätter zusammenzuheften: mit einer Vielzweckklammer, einer Spiralbindung aus dem Copy-Shop, mit etwas Leim an der oberen Kante oder einfach jede Seite mittig lochen und aufhängen.&lt;/p&gt;
 
-&lt;p&gt;Mich freut, wenn euch mein Kalender gefällt. Ihr könnt ihn gern weitergeben, er steht dazu unter einer Creative-Commons-Lizenz mit Namensnennung, nicht kommerzieller Nutzung und Weitergabe unter gleichen Bedingungen (&lt;a href=&quot;https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de&quot;&gt;CC BY-NC-SA&lt;/a&gt;). Wer meinen Kalender stärker bearbeiten möchte (beispielsweise die optionalen Feiertage aufs eigene Bundesland anpassen), schreibe mir einfach oder hinterlasse hier einen Kommentar, dann verschicke ich gern die SVG-Dateien.&lt;/p&gt;
+&lt;p&gt;Mich freut, wenn euch mein Kalender gefällt. Ihr könnt ihn gern weitergeben, er steht dazu unter einer Creative-Commons-Lizenz mit Namensnennung, nicht kommerzieller Nutzung und Weitergabe unter gleichen Bedingungen (&lt;a href=&quot;https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de&quot;&gt;CC BY-NC-SA&lt;/a&gt;). Wer meinen Kalender stärker bearbeiten möchte (beispielsweise die optionalen Feiertage aufs eigene Bundesland anpassen), schreibe mir einfach oder hinterlasse hier einen Kommentar, dann verschicke ich gern die &lt;abbr&gt;SVG&lt;/abbr&gt;-Dateien.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Update 9. Dez. 2026:&lt;/strong&gt; Habe den 31. September und 31. November entfernt und das &lt;abbr&gt;PDF&lt;/abbr&gt; neu hochgeladen.&lt;/p&gt;
 </description>
 	<link>https://charakterziffer.github.io/kalender-2027.html</link>
 	<dc:creator>Gerhard Großmann</dc:creator>
